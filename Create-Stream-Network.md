@@ -13,12 +13,23 @@ The module consists of the following scripts and functions:
 
 ***
 # FAQs
-* Do I need to run every script in the module?
-* What are the edits/changes needed before running the module?
+* **Do I need to run every script in the module?**  
+No. You only need to run the main script `createstreamnetwork.py`.  
+
+* **What are the edits/changes needed before running the module?**  
+Change the inputs in the "WorkSpace" and "Setup Input" section in `createstreamnetwork.py`.
+Modify the channel classification criteria in `channelclass.py` based on local topo and channel characteristics.
+You're also recommend to modify the threshold values in `soildepthscript.py`.
+
+* **What if I encounter error message when running the scripts?**  
+If it's an error message from the script, read the message and follow the instruction of the message. 
+If it's an error message with an error code, search ArcGIS with the error code and follow the explanations. 
 
 ***
-**Do I need to run every script in the module?**  
-No. You only need to run the main script `createstreamnetwork.py`.  
+
+
+
+
 
 
 
