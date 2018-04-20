@@ -3,6 +3,6 @@ The new create stream network module was written in Python with ArcPy packages. 
 The module consists of the following scripts and functions:
 
 `createstreamnetwork.py ` - main script for the module, edits and settings are here.
-`channelclass.py` - function for classify channel
-`soildepthscript` - function for generating soil depth raster 
-`wshdslope` -function for watershed slope
+`channelclass.py` - function for classify channel.
+`soildepthscript` - function for generating soil depth raster.
+`wshdslope` -function for watershed slope.
