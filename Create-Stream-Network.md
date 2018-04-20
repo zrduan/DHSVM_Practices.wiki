@@ -6,3 +6,4 @@ The module consists of the following scripts and functions:
 `channelclass.py` - function for classify channel.
 `soildepthscript` - function for generating soil depth raster.
 `wshdslope` -function for watershed slope.
+
