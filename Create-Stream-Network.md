@@ -1,1 +1,5 @@
-Notes for using Create Stream Network scripts 
+The new create stream network module was written in Python with ArcPy packages. It was the update version of the original AML scripts to pre-process the stream related files required to run DHSVM. 
+
+The module consists of the following scripts and functions:
+
+`createstreamnetwork.py `
