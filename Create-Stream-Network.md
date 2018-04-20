@@ -1,11 +1,9 @@
-The new create stream network module was written in Python with ArcPy packages. It was the update version of the original AML scripts to pre-process the stream related files required to run DHSVM. 
+The [new create stream network module](https://github.com/pnnl/DHSVM-PNNL/tree/master/CreateStreamNetwork_PythonV) was written in Python with ArcPy packages. It was the update version of the original AML scripts to pre-process the stream related files required to run DHSVM. 
 
-
+***
 The module consists of the following scripts and functions:
 
-`createstreamnetwork.py ` 
-***
-- main script for the module, edits and settings are here.
+`createstreamnetwork.py ` - main script for the module, edits and settings are here.
 
 `channelclass.py` - function for classify channel.
 
@@ -18,7 +16,6 @@ The module consists of the following scripts and functions:
 `rowcolmap.py`
 
 `streammapfile.py`
-
 
 
 
