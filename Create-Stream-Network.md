@@ -12,4 +12,14 @@ The module consists of the following scripts and functions:
 `streammapfile.py`
 
 ***
+# FAQs
+* Do I need to run every script in the module?
+* What are the edits/changes needed before running the module?
 
+***
+**Do I need to run every script in the module?**  
+No. You only need to run the main script `createstreamnetwork.py`.  
+
+
+
+ 
