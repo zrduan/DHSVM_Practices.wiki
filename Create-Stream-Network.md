@@ -3,19 +3,13 @@ The [new create stream network module](https://github.com/pnnl/DHSVM-PNNL/tree/m
 ***
 The module consists of the following scripts and functions:
 
-`createstreamnetwork.py ` - main script for the module, edits and settings are here.
-
-`channelclass.py` - function for classify channel.
-
-`soildepthscript` - function for generating soil depth raster.
-
-`wshdslope` -function for watershed slope.
-
-`roadaspect.py`
-
-`rowcolmap.py`
-
+`createstreamnetwork.py ` - main script for the module, edits and settings are here.  
+`channelclass.py` - function for channel classification.  
+`soildepthscript.py` - function for generating soil depth raster.  
+`wshdslope.py` - function for watershed slope.  
+`roadaspect.py`  
+`rowcolmap.py`  
 `streammapfile.py`
 
-
+***
 
